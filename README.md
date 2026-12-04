@@ -1,12 +1,20 @@
-# 桔子打卡隐私政策
+# 应用隐私政策（静态页）
 
-静态中文网页。仓库根目录的 `index.html` 打开就是全文，不需要构建，不需要登录。
+GitHub Pages 静态站点，**不需要构建**。仓库根目录保留 `.nojekyll`。
 
-推送时只推本目录里的文件，不要推整个手表工程。`index.html` 必须在仓库根目录，旁边保留 `.nojekyll`。
+## 页面一览
 
-1. 新建一个 **Public** 仓库。
-2. 把 `index.html` 和 `.nojekyll` 放到仓库根目录并推送到 `main`。
-3. **Settings → Pages**，Source 选 **Deploy from a branch**，Branch 选 `main`，文件夹选 **`/ (root)`**。
-4. 打开 `https://<用户名>.github.io/<仓库名>/`，确认不用登录就能看到正文。
+| 应用 | 路径 | 公开地址 |
+|------|------|----------|
+| 桔子打卡 | `/`（`index.html`） | `https://gaogaogaogao.github.io/privacyh5/` |
+| 生活提醒 | `/lifetip/` | `https://gaogaogaogao.github.io/privacyh5/lifetip/` |
 
-隐私权利说明在同一页的「你可以做什么」。若后台还有「隐私权利网址」，填 `https://<用户名>.github.io/<仓库名>/#rights`。
+桔子打卡原文仍在根目录，**未改动其条款路径**，避免已上架链接失效。生活提醒为新增子目录，互不影响。
+
+## 发布
+
+1. 只推送本仓库文件到 `main`。
+2. **Settings → Pages**：Source 选 **Deploy from a branch**，Branch 选 `main`，文件夹 **`/ (root)`**。
+3. 打开上表地址，确认无需登录即可访问。
+
+隐私权利锚点示例：`…/lifetip/#rights`。
